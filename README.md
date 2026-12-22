@@ -15,7 +15,7 @@
 I am a **Software Developer** specializing in resilient **.NET backend architectures** and production-grade **iOS & Android applications** published on the App Store and Google Play. After **7+ years** in enterprise healthcare software operations and database management, I am currently **open to new Backend / Full-Stack / Mobile Developer opportunities (Remote or Ankara Hybrid)**.
 
 * 🌐 **Portfolio & Products:** Showcasing my mobile apps and open-source engineering work at [eelsoftware.com](https://www.eelsoftware.com/) and [teknofuzyon.com](https://www.teknofuzyon.com/).
-* 📱 **Published Mobile Apps:** Active publisher with **4 live applications** on the **Apple App Store** and **Google Play Store**.
+* 📱 **Published Mobile Apps & Games:** **6 mobile apps & games** across **Apple App Store** and **Google Play Store** (including cross-platform iOS & Android).
 * 🔭 **Backend Focus:** .NET 8/9/10, Clean Architecture & DDD, Distributed Systems Patterns (Transactional Outbox, Idempotency, Concurrency & Double-Spend Defense, Rate Limiting, Server-Driven UI).
 * ✍️ **Sharing Knowledge:** Regularly publishing hands-on architecture deep-dives and engineering benchmarks on [LinkedIn](https://www.linkedin.com/in/emre-salg%C4%B1r-a98b21174/).
 
@@ -28,7 +28,9 @@ I am a **Software Developer** specializing in resilient **.NET backend architect
 | 🕌 **Vaktin: Namaz, Kıble, Zikir** | Comprehensive daily companion app for prayer times, Qibla compass, and Dhikr counting. | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/us/app/vaktin-namaz-k%C4%B1ble-zikir/id6779537878) [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.vaktinn.app&hl=tr&pli=1) |
 | 🚗 **Garajım: Dijital Araç Asistanı** | Digital automotive assistant for tracking vehicle maintenance, fuel logs, and periodic service records. | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/us/app/garaj%C4%B1m-dijital-ara%C3%A7-asistan%C4%B1/id6799922391) |
 | 📱 **HCT - Hayatını Cebinde Tut** | Practical productivity and daily life management application. | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/us/app/hct-hayat%C4%B1n%C4%B1-cebinde-tut/id6817709283) |
-| 🏛️ **Gizemli Müze** | Interactive and educational museum discovery and mobile experience app. | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/us/app/gizemli-m%C3%BCze/id6797477771) |
+| 🏛️ **Gizemli Müze (3D Match)** | Offline 60 FPS 3D block-matching & museum artifact collection mobile game. | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/tr/app/gizemli-m%C3%BCze-3d-match/id6797477771) |
+| 🌸 **Ayduna - Regl ve Gebelik Takip** | Privacy-first menstrual cycle, LMP, and pregnancy week tracking app. | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/tr/app/ayduna-regl-ve-gebelik-takip/id6836840885) |
+| 🌍 **Lorevia - Kelime Atlası** | 1,000+ TR/EN word puzzles, 12 wonder jigsaws, and 24 custom 3D collectible stamps. | [![EEL Software](https://img.shields.io/badge/EEL_Software-eelsoftware.com-0F172A?style=flat-square&logo=google-chrome&logoColor=white)](https://www.eelsoftware.com/) |
 
 ---
 
