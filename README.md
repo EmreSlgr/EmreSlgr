@@ -1,10 +1,10 @@
 # Hi there, I'm Emre Salgır 👋
 ### Software Developer | .NET Backend & Mobile (iOS / Android) Developer
 
+[![Open to Work](https://img.shields.io/badge/Status-Open_to_Work_(Remote_%2F_Hybrid)-16A34A?style=for-the-badge&logo=checkmarx&logoColor=white)](mailto:emre.salgir@gmail.com)
 [![EEL Software](https://img.shields.io/badge/EEL_Software-eelsoftware.com-0F172A?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.eelsoftware.com/)
 [![Website](https://img.shields.io/badge/Website-teknofuzyon.com-007ACC?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.teknofuzyon.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emre-salg%C4%B1r-a98b21174/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EmreSlgr)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emre.salgir@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=EmreSlgr&color=blue&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/EmreSlgr)
 
@@ -12,18 +12,16 @@
 
 ### 🚀 About Me
 
-I am a passionate **Software Developer** and founder at [EEL Software](https://www.eelsoftware.com/) & [Teknofüzyon](https://www.teknofuzyon.com/), specializing in building robust **.NET backend systems** and publishing production-grade **iOS & Android applications** on the App Store and Google Play.
+I am a **Software Developer** specializing in resilient **.NET backend architectures** and production-grade **iOS & Android applications** published on the App Store and Google Play. After **7+ years** in enterprise healthcare software operations and database management, I am currently **open to new Backend / Full-Stack / Mobile Developer opportunities (Remote or Ankara Hybrid)**.
 
-* 🌐 **Websites & Products:** Showcasing my apps and open-source engineering work at [eelsoftware.com](https://www.eelsoftware.com/) and building solutions at [teknofuzyon.com](https://www.teknofuzyon.com/).
-* 📱 **Published Mobile Apps:** Active developer with multiple live applications on both **Apple App Store** and **Google Play Store**.
-* 🔭 **Backend Focus:** High-throughput APIs, distributed systems patterns (Transactional Idempotency, Concurrency & Race Conditions, Rate Limiting), Clean Architecture.
+* 🌐 **Portfolio & Products:** Showcasing my mobile apps and open-source engineering work at [eelsoftware.com](https://www.eelsoftware.com/) and [teknofuzyon.com](https://www.teknofuzyon.com/).
+* 📱 **Published Mobile Apps:** Active publisher with **4 live applications** on the **Apple App Store** and **Google Play Store**.
+* 🔭 **Backend Focus:** .NET 8/9/10, Clean Architecture & DDD, Distributed Systems Patterns (Transactional Outbox, Idempotency, Concurrency & Double-Spend Defense, Rate Limiting, Server-Driven UI).
 * ✍️ **Sharing Knowledge:** Regularly publishing hands-on architecture deep-dives and engineering benchmarks on [LinkedIn](https://www.linkedin.com/in/emre-salg%C4%B1r-a98b21174/).
 
 ---
 
 ### 📱 Live Published Mobile Applications
-
-Here are my mobile applications currently published and active on the **Apple App Store** and **Google Play Store**:
 
 | Application | Description | Platforms & Store Links |
 | :--- | :--- | :--- |
@@ -31,6 +29,20 @@ Here are my mobile applications currently published and active on the **Apple Ap
 | 🚗 **Garajım: Dijital Araç Asistanı** | Digital automotive assistant for tracking vehicle maintenance, fuel logs, and periodic service records. | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/us/app/garaj%C4%B1m-dijital-ara%C3%A7-asistan%C4%B1/id6799922391) |
 | 📱 **HCT - Hayatını Cebinde Tut** | Practical productivity and daily life management application. | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/us/app/hct-hayat%C4%B1n%C4%B1-cebinde-tut/id6817709283) |
 | 🏛️ **Gizemli Müze** | Interactive and educational museum discovery and mobile experience app. | [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/us/app/gizemli-m%C3%BCze/id6797477771) |
+
+---
+
+### 📌 Featured Engineering Showcases
+
+| Project | Description | Key Tech / Highlights |
+| :--- | :--- | :--- |
+| 📦 **[Transactional Outbox Pattern](https://github.com/EmreSlgr/dotnet-transactional-outbox)** | Eliminates the Dual-Write problem during broker outages with atomic SQLite ACID transactions, background relay, dead-lettering, and an idempotent consumer. | .NET 10, SQLite ACID, Outbox Relay, 8 xUnit Tests |
+| 🧩 **[.NET 10 Server-Driven UI (SDUI)](https://github.com/EmreSlgr/dotnet-server-driven-ui)** | Server-Driven UI engine with SemVer negotiation, deterministic A/B rollouts, ETag 304 caching, and native SwiftUI / Jetpack Compose clients. | .NET 10, Polymorphic JSON, SwiftUI, Jetpack Compose, 9 xUnit Tests |
+| 🏢 **[HR Clean Architecture Engine](https://github.com/EmreSlgr/hr-management-clean-architecture)** | Enterprise HR & leave management platform with rich domain invariants, JWT RBAC, automated seeder, and Stripe-inspired dashboard. | .NET 10, Clean Architecture, DDD, EF Core, 16 xUnit Tests |
+| 🔄 **[Mobile Offline-First Sync](https://github.com/EmreSlgr/mobile-offline-first-sync-engine)** | Offline-first sync engine with delta push/pull and Last-Write-Wins (LWW) conflict resolution for mobile apps. | C#, SQLite, Delta Sync Protocol, Conflict Resolution |
+| 🛡️ **[Transactional Idempotency](https://github.com/EmreSlgr/dotnet-transactional-idempotency)** | Prevents double-charging during network drops and client retries in payment systems. | SQLite ACID Transactions, Idempotency-Key, Safe Replay |
+| ⚡ **[Race Condition & Double-Spend](https://github.com/EmreSlgr/dotnet-race-condition-double-spend)** | Concurrency simulation demonstrating how naive checks fail and how critical sections protect account balances. | Multithreading, SemaphoreSlim, Atomic Operations |
+| 🚦 **[ASP.NET Core Rate Limiting](https://github.com/EmreSlgr/aspnetcore-rate-limiting)** | Zero-dependency, framework-native API rate limiting protecting endpoints from brute-force & DDoS. | Sliding Window Limiter, RFC 6585, Minimal APIs |
 
 ---
 
@@ -61,18 +73,6 @@ Here are my mobile applications currently published and active on the **Apple Ap
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Clean Architecture](https://img.shields.io/badge/Architecture-Clean%20%2F%20Modular-blue?style=flat-square)
 ![xUnit](https://img.shields.io/badge/Testing-xUnit-brightgreen?style=flat-square)
-
----
-
-### 📌 Featured Engineering Showcases
-
-| Project | Description | Key Tech / Highlights |
-| :--- | :--- | :--- |
-| 🏢 **[HR Clean Architecture Engine](https://github.com/EmreSlgr/hr-management-clean-architecture)** | Enterprise HR & leave management platform with rich domain invariants, JWT RBAC, automated seeder, and Stripe-inspired dashboard. | Clean Architecture, DDD, JWT RBAC, EF Core 9, 16 xUnit Tests |
-| 🔄 **[Mobile Offline-First Sync](https://github.com/EmreSlgr/mobile-offline-first-sync-engine)** | Offline-first sync engine with delta push/pull and Last-Write-Wins (LWW) conflict resolution for mobile apps. | SQLite, Delta Sync Protocol, Conflict Resolution |
-| 🛡️ **[Transactional Idempotency](https://github.com/EmreSlgr/dotnet-transactional-idempotency)** | Prevents double-charging during network drops and client retries in payment systems. | SQLite ACID Transactions, Idempotency-Key, Safe Replay |
-| ⚡ **[Race Condition & Double-Spend](https://github.com/EmreSlgr/dotnet-race-condition-double-spend)** | Concurrency simulation demonstrating how naive checks fail and how critical sections protect account balances. | Multithreading, SemaphoreSlim, Atomic Operations |
-| 🚦 **[ASP.NET Core Rate Limiting](https://github.com/EmreSlgr/aspnetcore-rate-limiting)** | Zero-dependency, framework-native API rate limiting protecting endpoints from brute-force & DDoS. | Sliding Window Limiter, RFC 6585, Minimal APIs |
 
 ---
 
