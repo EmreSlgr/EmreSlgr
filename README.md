@@ -1,6 +1,7 @@
 # Hi there, I'm Emre Salgır 👋
 ### Software Developer | .NET Backend & Mobile (iOS / Android) Developer
 
+[![EEL Software](https://img.shields.io/badge/EEL_Software-eelsoftware.com-0F172A?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.eelsoftware.com/)
 [![Website](https://img.shields.io/badge/Website-teknofuzyon.com-007ACC?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.teknofuzyon.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emre-salg%C4%B1r-a98b21174/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EmreSlgr)
@@ -11,9 +12,9 @@
 
 ### 🚀 About Me
 
-I am a passionate **Software Developer** and founder at [Teknofüzyon](https://www.teknofuzyon.com/), specializing in building robust **.NET backend systems** and publishing production-grade **iOS & Android applications** on the App Store and Google Play.
+I am a passionate **Software Developer** and founder at [EEL Software](https://www.eelsoftware.com/) & [Teknofüzyon](https://www.teknofuzyon.com/), specializing in building robust **.NET backend systems** and publishing production-grade **iOS & Android applications** on the App Store and Google Play.
 
-* 🌐 **Website & Products:** Building consumer and enterprise software solutions at [teknofuzyon.com](https://www.teknofuzyon.com/).
+* 🌐 **Websites & Products:** Showcasing my apps and open-source engineering work at [eelsoftware.com](https://www.eelsoftware.com/) and building solutions at [teknofuzyon.com](https://www.teknofuzyon.com/).
 * 📱 **Published Mobile Apps:** Active developer with multiple live applications on both **Apple App Store** and **Google Play Store**.
 * 🔭 **Backend Focus:** High-throughput APIs, distributed systems patterns (Transactional Idempotency, Concurrency & Race Conditions, Rate Limiting), Clean Architecture.
 * ✍️ **Sharing Knowledge:** Regularly publishing hands-on architecture deep-dives and engineering benchmarks on [LinkedIn](https://www.linkedin.com/in/emre-salg%C4%B1r-a98b21174/).
@@ -85,6 +86,7 @@ Here are my mobile applications currently published and active on the **Apple Ap
 
 ### 📬 Connect With Me
 
+* 🚀 **EEL Software:** [eelsoftware.com](https://www.eelsoftware.com/)
 * 🌐 **Website:** [teknofuzyon.com](https://www.teknofuzyon.com/)
 * 💼 **LinkedIn:** [linkedin.com/in/emre-salgır-a98b21174](https://www.linkedin.com/in/emre-salg%C4%B1r-a98b21174/)
 * 📧 **Email:** [emre.salgir@gmail.com](mailto:emre.salgir@gmail.com)
